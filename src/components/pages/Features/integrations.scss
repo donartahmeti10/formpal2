@@ -1,0 +1,147 @@
+.integrations {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+    padding: 0 10%;
+    margin-bottom: 5%;
+    .left-integrations {
+      width: 60%;
+      .image1-integrations {
+        background: rgb(44,124,29);
+        background: linear-gradient(40deg, rgba(44,124,29,1) 0%, rgba(20,242,225,1) 100%);
+        border-radius: 10%;
+        width: 40%;
+        rotate: -10deg;
+        padding: 23%;
+        margin-left: 9%;
+      }
+      .image2-integrations {
+        content: url("../../../assets/features-page/online-payment-b561de51-0283-4f03-bba8-df1b3f4d03ba-766d4e9-640x289.png");
+        width: 35%;
+        position: absolute;
+        top: 10%;
+      }
+    
+    }
+    .right-integrations {
+      width: 40%;
+      h1 {
+        font-size: max(20px, 2vw);
+        margin-bottom: max(20px, 1.5vw);
+      }
+      .right-img-integrations {
+        display: flex;
+        align-items: center;
+        margin-bottom: max(20px, 1.5vw);
+        .icon-integrations {
+          content: url("../../../assets/features/Rectangle\ 9.png");
+          width: max(30px, 3vw);
+          position: absolute;
+        }
+        .img-integrations {
+          content: url("../../../assets/features/Icon\ ionic-ios-card.png");
+          width: max(13px, 1.3vw);
+          z-index: 1;
+          margin-left: max(8px, .9vw);
+        font-size: max(20px, 2vw);
+      }
+    }
+    .text-gap{
+        display: flex;
+        flex-direction: column;
+        small {
+            font-size: max(10px, 0.8vw);
+            padding-bottom: max(10px,1vw);
+          }
+          span {
+            font-size: max(10px, 0.8vw);
+          }
+    }
+  
+      .flex-integrations{
+        display: flex;
+        align-items: center;
+        gap: max(10px, .7vw);
+        margin-top: max(15px,1vw);
+        &:hover svg{
+          animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+          -webkit-animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+      }
+        svg{
+          font-size: max(25px,2vw);
+          color: #541FFA;
+        }
+        p{
+          font-size: max(13px,1vw);
+        }
+      }
+  } 
+}
+
+@media (max-width:1000px) {
+    .integrations{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 0 2.5%;
+        gap: max(20px,2.5vw);
+        .right-integrations{
+            width: 100%;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        margin: 0 auto;
+        text-align: center;
+        }
+        .left-integrations{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 8%;
+            margin: 0 auto;
+            .image2-integrations{
+                width: 42%;
+                top: 20%;
+            }
+           
+        }
+    }
+  
+}
+
+@media (max-width:600px) {
+  .integrations{
+      .left-integrations{
+        .image2-integrations{
+          top: max(30px,10vw);
+      }
+      }
+  }
+}
+
+@media (max-width:370px) {
+  .integrations{
+      .left-integrations{
+          .image3-integration{
+            top: 16%;
+            @media (max-width:340px) {
+              top: 15%;
+            }
+          }
+          .image4-integration{
+            top: 22%;
+            @media (max-width:340px) {
+              top: 20%;
+            }
+          }
+          .image5-integration{
+            bottom: 70%;
+            @media (max-width:340px) {
+              bottom: 73%;
+            }
+          }
+      }
+  }
+}

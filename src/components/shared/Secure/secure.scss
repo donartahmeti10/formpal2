@@ -1,0 +1,43 @@
+.secure {
+  position: relative;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  overflow: hidden;
+  gap: max(20px, 1.5vw); 
+  margin:0 auto;
+  padding:0% 30% 5%;
+  button {
+    background: #f4f3ff;
+    color: #3214f2;
+    font-size: max(13px, 0.80vw);
+    border-radius: max(20px, 1.5vw);
+    padding: max(10px, 0.6vw) max(19.5px, 1.25vw) max(10.5px, 0.65vw);
+    font-weight: 400;
+    overflow: hidden;
+    border: none;
+    cursor: pointer;
+  }
+  .secure-image {
+    position: absolute;
+    content: url("../../../assets/home/Rectangle\ 6.png");
+    width: max(200px,25vw);
+    right: 20%;
+  }
+  h2 {
+    font-size: max(25px, 2.6vw);
+  }
+  p {
+    font-size: max(14px, 0.9vw);
+    font-weight: 400;
+  }
+
+}
+
+
+@media (max-width:1000px) {
+.secure{
+  padding: 0 2.5%;
+}
+}

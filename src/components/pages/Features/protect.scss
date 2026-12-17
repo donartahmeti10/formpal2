@@ -1,0 +1,122 @@
+.protect {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  position: relative;
+  padding: 0 10%;
+  margin-bottom: 5%;
+  margin-top: 10%;
+  .left-protect {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    width: 60%;
+
+    .image1-protect {
+      background: rgb(50,20,242);
+      background: linear-gradient(40deg, rgba(50,20,242,0.9698004201680672) 0%, rgba(50,238,252,1) 100%);      padding: 25%;
+      border-radius: 10%;
+      width: 40%;
+      rotate: 15deg;
+    }
+    .image2-protect {
+      content: url("../../../assets/features-page/security-compliance-76dac3dc-3dc4-485b-935e-69cdfa6176ca-486bd05-640x264.png");
+      width: 38%;
+      position: absolute;
+      top: 0;
+      margin-right: 2%;
+      display: block;
+    }
+  }
+  .right-protect {
+    width: 40%;
+    .right-img1 {
+      display: flex;
+      align-items: center;
+      margin-bottom: max(20px, 1.5vw);
+      .icon1-protect {
+        content: url("../../../assets/features/Rectangle\ 92.png");
+        width: max(30px, 3vw);
+        position: absolute;
+      }
+      .img1-protect {
+        content: url("../../../assets/features//security.png");
+        width: max(15px, 1.2vw);
+        z-index: 1;
+        margin-left: max(8px, .9vw);
+        margin-bottom: 1%;
+      }
+    }
+    h1 {
+      font-size: max(20px, 2vw);
+      margin-bottom: max(20px, 1.5vw);
+    }
+    small {
+      font-size: max(10px, 0.8vw);
+      margin-bottom: max(10px,1vw);
+    }
+    span {
+        font-size: max(10px, 0.8vw);
+      }
+    .flex-2 {
+      display: flex;
+      align-items: center;
+      gap: max(10px, 0.7vw);
+      margin-top: max(15px, 1vw);
+      &:hover svg{
+        animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+        -webkit-animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+    }
+      svg {
+        font-size: max(25px, 2vw);
+        color: #541ffa;
+      }
+      p {
+        font-size: max(13px, 1vw);
+      }
+    }
+  }
+}
+
+@media (max-width: 1000px) {
+  .protect {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 2.5%;
+    margin-top: 5%;
+    .left-protect {
+      padding-top: 5%;
+      .image2-protect {
+        top: max(250px,26vw);
+        min-width: 50%;
+      }
+    }
+    .right-protect {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+    }
+  }
+}
+@media (max-width: 430px) {
+    .protect {
+      .left-protect {
+        .image2-protect {
+          margin-top: 7%;
+        }
+      }
+    }
+}
+@media (max-width: 300px) {
+    .protect {
+      .left-protect {
+        .image2-protect {
+          margin-top: 12%;
+        }
+      }
+    }
+  }

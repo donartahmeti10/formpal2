@@ -1,0 +1,642 @@
+.signup{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    flex-wrap: wrap;
+    padding: 0 5%;
+    margin-top:7.5% ;
+    .left-signup{
+        width: 50%;
+        .top-signup{
+            padding: 2.5% 5% 5%;
+            width: 80%;
+            background-color: #fff;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+          @media (max-width:1100px) {
+            width: 90%;
+          }
+            h1{
+                font-size: max(20px,2vw);
+                margin-bottom: max(5px,.5vw);
+            }
+            p{
+                font-size: max(13px,1vw);
+                color: #707070;
+                display: flex;
+                align-items: center;
+                gap: max(5px,.5vw);
+                margin-bottom: max(15px,1.5vw);
+                .login{
+                    font-size: max(13px,1vw);
+                    color: #f68c37;
+                }
+            }
+            h4{
+                font-size: max(15px,1.2vw);
+            }
+        }
+        .name{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            small{
+                font-size: max(10px,.8vw);
+                color: #6B6B80;
+                font-weight: 500;
+            }
+        }
+        .username {
+            border: 1px solid #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: max(10px,.8vw) max(10px,1vw);
+            width: 100%;
+            margin-bottom: max(13px,1vw);
+            border-radius: 5px;
+            
+            span {
+              display: flex;
+              color: #ddd;
+            }
+            span svg {
+              font-size: max(13px, 1.1vw);
+              color: #ddd;
+              margin: 0 7px 0 0;
+            }
+            svg {
+              color: #ddd;
+              cursor: pointer;
+              font-size: max(13px,1.1vw);
+            }
+          }
+          .adress{
+            small{
+                font-size: max(10px,.8vw);
+                color: #6B6B80;
+                font-weight: 500;
+            }
+          }
+          .username input {
+            border: none;
+            flex: 1;
+            border: 0;
+            outline: none;
+            cursor: pointer;
+            font-size: max(10px, 0.9vw);
+          }
+          .username1 {
+            border: 1px solid #ccc;
+            display: flex;
+            align-items: center;
+            padding: max(10px,.8vw) max(10px,1vw);
+            width: 100%;
+            margin-bottom: max(13px,1vw);
+            border-radius: 5px;
+            span {
+              display: flex;
+              color: #ddd;
+            }
+          }
+          .username1 input {
+            border: none;
+            flex: 1;
+            border: 0;
+            outline: none;
+            cursor: pointer;
+            font-size: max(10px, 0.9vw);
+          }
+          .last-row{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            h5{
+                font-size: max(10px,.7vw);
+                font-weight: 400;
+                color: #6B6B80;
+                display: flex;
+                align-items: center;
+                gap: max(4px,.3vw);
+                h4{
+                  font-size: max(10px,.7vw);
+                  font-weight: 400;
+                  color: var(--main-color);
+                }
+            }
+            .btn{
+                padding: max(7px,.6vw) max(25px,2.5vw);
+            }
+          }
+          .terms{
+            display: flex;
+            flex-direction: column;
+            gap: max(5px,.3vw);
+          }
+    }
+    .right-signup{
+        width: 50%;
+
+        .image1-signup{
+          content: url('../../../assets/signup/Rectangle\ 5.png');
+          width: 70%;
+          position: absolute;
+          top: -40%;
+          right: 0%;
+          z-index: -1;
+          @media (max-width:1200px) {
+            top: -25%;
+          }
+        }
+        .image2-signup{
+          content: url('../../../assets/signup/Rectangle\ 5\ Copy.png');
+          width: 70%;
+          position: absolute;
+          top: -40%;
+          right:0%;
+          z-index: -1;
+          @media (max-width:1200px) {
+            top: -25%;
+          }
+        }
+        .right-carousel{
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          margin-bottom: 30%;
+          h1{
+            font-size: max(20px,2vw);
+            padding-left: max(25px,2.8vw);
+            margin-bottom: max(25px,2vw);
+            color: #fff;
+          }
+          .inner-links {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+          }
+          .menu-main-link {
+            position: relative;
+            margin: max(4px, 0.6vw) 0;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            width: 40%;
+          }
+          .main {
+            width: 100%;
+            position: relative;
+            z-index: 3;
+            padding: max(7px, 0.5vw) max(10px, 1vw);
+            display: flex;
+            align-items: center;
+            height: 100%;
+            &:hover {
+              .circle {
+                background-color: #1c0fd7;
+                border: 5px solid #f68c37;
+              }
+              .icon {
+                filter: brightness(1%) invert(100%);
+                color: #fff;
+              }
+            }
+          }
+          .icon-container {
+            width: max(15.5px, 1.3vw);
+            max-height: max(15.5px, 1.3vw);
+            margin-right: max(15px, 1.3vw);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+          .circle {
+            position: absolute;
+            width: max(35px, 2.6vw);
+            height: max(35px, 2.6vw);
+            border: 1px solid #efefef;
+            border-radius: 50%;
+            z-index: 1;
+          }
+          .icon {
+            width: 40%;
+            max-height: max(20px, 1.4vw);
+            z-index: 2;
+            flex: 1;
+          }
+          .wrapper {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+          }
+          .title {
+            flex: 1;
+          }
+          h3 {
+            font-size: max(10px, 0.85vw);
+            color: #fff;
+            text-transform: uppercase;
+            margin-bottom: max(3px, 0.2vw);
+            font-weight: 500;
+          }
+          .paragraf {
+            p {
+              font-size: max(9px, 0.7vw);
+              color: #fff;
+              font-weight: 400;
+            }
+          }
+          .rec-arrow,
+          .rec-arrow-left,
+          .rec-arrow-right {
+            position: absolute;
+            z-index: 1;
+            border: 1px solid !important;
+            box-shadow: none !important;
+            background: #fff !important;
+            width: max(20px, 2.2vw) !important;
+            height: max(20px, 1.8vw) !important;
+            min-width: max(20px, 2.2vw) !important;
+            min-height: max(20px, 1.8vw) !important;
+            max-width: max(20px, 2.2vw) !important;
+            max-height: max(20px, 1.8vw) !important;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: max(13.5px, 1vw) !important;
+            border-radius: 50px !important;
+            color: #222 !important;
+          }
+          .rec-arrow-right {
+            top: 65%;
+            right: 29%;
+          }
+          .rec-arrow-left {
+            top: 65% ;
+            right:32%;
+          }
+          .rec-slider-container {
+            margin: 0 !important;
+          } 
+          .rec-pagination{
+            display: none;
+          }
+        }
+    }
+}
+
+
+@media (max-width:1000px) {
+  .signup{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 2.5%;
+    gap: max(10px,1vw);
+    .left-signup{
+      width: 55%;
+      margin-left: 10%;
+      .top-signup{
+        width: 100%;
+      }
+    }
+    .right-signup{
+      margin: 25% auto;
+      .image1-signup{
+        width: 75%;
+        top: 43%;
+        right: 15%;
+      
+      }
+      .image2-signup{
+        width: 75%;
+        top: 43%;
+        right:15%;
+      }
+      .right-carousel{
+        .rec-arrow-right {
+          top: 78%;
+          right: 50%;
+        }
+        .rec-arrow-left {
+          top: 78% ;
+          right:53%;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width:850px) {
+  .signup{
+    .right-signup{
+      margin: 25% auto;
+      .image1-signup{
+        width: 80%;
+        top: 43%;
+        right: 10%;
+      
+      }
+      .image2-signup{
+        width: 80%;
+        top: 43%;
+        right:10%;
+      }
+      .right-carousel{
+        .menu-main-link{
+          width: 50%;
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width:750px) {
+  .signup{
+    .left-signup{
+      width: 65%;
+  
+    }
+    .right-signup{  
+      width: 100%;
+      margin: 25% auto;
+      h1{
+      text-align: center;
+      margin-right: max(70px,10vw);
+      }
+      .image1-signup{
+        width: 100%;
+        top: 42%;
+        right: 0%;
+  
+      }
+      .image2-signup{
+        width: 100%;
+        top: 42%;
+        right:0;
+      }
+      .right-carousel{
+        .menu-main-link{
+          width: 55%;
+          margin-left: max(30px,15vw);
+        }
+        .rec-arrow-right {
+          top: 75%;
+          right: 50%;
+          @media (max-width:650px) {
+            top: 77%;
+          }
+        }
+        .rec-arrow-left {
+          top: 75% ;
+          right:54%;
+          @media (max-width:650px) {
+            top: 77%;
+          }
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width:600px) {
+  .signup{
+    .left-signup{
+      width: 75%;
+      margin-top: 10%;
+      margin-left: 0;
+
+    }
+    .right-signup{
+      margin: 25% auto;
+      h1{
+      text-align: center;
+      margin-right: max(70px,20vw);
+      }
+      .image1-signup{
+        width: 110%;
+        top: 46%;
+        right: 0%;
+  
+      }
+      .image2-signup{
+        width: 110%;
+        top: 46%;
+        right:0;
+      }
+      .right-carousel{
+        .menu-main-link{
+          width: 55%;
+          margin-right: 15%;
+        }
+        .rec-arrow-right {
+          top: 79%;
+          right: 54%;
+        }
+        .rec-arrow-left {
+          top: 79% ;
+          right:60%;
+        }
+      }
+    }
+  }
+}
+
+
+
+@media (max-width:550px) {
+  .signup{
+    overflow: hidden;
+    .left-signup{
+      width: 75%;
+      margin-top: 10%;
+      .name{
+        display: flex;
+        flex-direction: column;
+        align-items: normal;
+      }
+      .last-row{
+        display: flex;
+        flex-direction: column;
+        gap: max(10px,1vw);
+      }
+    }
+    .right-signup{
+      margin: 25% auto;
+      h1{
+      text-align: center;
+      margin-right: max(70px,20vw);
+      }
+      .image1-signup{
+        width: 130%;
+        top: 56%;
+        right: -30px;
+  
+      }
+      .image2-signup{
+        width: 130%;
+        top: 55%;
+        right:-30px;
+      }
+      .right-carousel{
+        h1{
+          margin-right:30%;
+        }
+        .menu-main-link{
+          width: 55%;
+          margin-right: 25%;
+        }
+        .rec-arrow-right {
+          top: 85%;
+          right: 54%;
+        }
+        .rec-arrow-left {
+          top: 85% ;
+          right:60%;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width:450px) {
+  .signup{
+    .right-signup{
+      margin: 25% auto;
+      h1{
+      text-align: center;
+      margin-right: max(70px,20vw);
+      }
+      .image1-signup{
+        width: 140%;
+        top: 57%;
+        right: -50px;
+  
+      }
+      .image2-signup{
+        width: 140%;
+        top: 57%;
+        right:-50px;
+      }
+      .right-carousel{
+        h1{
+          margin-right:30%;
+        }
+        .menu-main-link{
+          width: 55%;
+          margin-right: 25%;
+        }
+        .rec-arrow-right {
+          top: 88%;
+          right: 54%;
+        }
+        .rec-arrow-left {
+          top: 88% ;
+          right:60%;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width:400px) {
+  .signup{
+    .right-signup{
+      margin: 35% auto;
+      h1{
+      text-align: center;
+      margin-right: max(70px,20vw);
+      }
+      .image1-signup{
+        width: 180%;
+        top: 56%;
+        right: -30%;
+  
+      }
+      .image2-signup{
+        width: 180%;
+        top: 56%;
+        right:-30%;
+      }
+      .right-carousel{
+        .rec-arrow-right {
+          top: 88%;
+          right: 47%;
+        }
+        .rec-arrow-left {
+          top: 88% ;
+          right:55%;
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width:350px) {
+  .signup{
+    .right-signup{
+      margin: 35% auto;
+      h1{
+      text-align: center;
+      margin-right: max(70px,20vw);
+      }
+      .image1-signup{
+        width: 200%;
+        top: 57%;
+        right: -47%;
+  
+      }
+      .image2-signup{
+        width: 200%;
+        top: 57%;
+        right:-47%;
+      }
+      .right-carousel{
+        .rec-arrow-right {
+          top: 88%;
+          right: 47%;
+        }
+        .rec-arrow-left {
+          top: 88% ;
+          right:55%;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width:320px) {
+  .signup{
+    .right-signup{
+      margin: 35% auto;
+      h1{
+      text-align: center;
+      margin-right: max(70px,20vw);
+      }
+      .image1-signup{
+        width: 250%;
+        top: 57%;
+        right: -60%;
+  
+      }
+      .image2-signup{
+        width: 250%;
+        top: 57%;
+        right:-60%;
+      }
+      .right-carousel{
+        .rec-arrow-right {
+          top: 90%;
+          right: 47%;
+        }
+        .rec-arrow-left {
+          top: 90% ;
+          right:55%;
+        }
+      }
+    }
+  }
+}

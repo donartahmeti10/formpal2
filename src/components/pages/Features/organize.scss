@@ -1,0 +1,123 @@
+.organize {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+    padding: 0 10%;
+    margin: 10% 0;
+    .left-organize {
+      width: 60%;
+      display: block;
+      .image1-organize {
+        background: rgb(252,56,50);
+        background: linear-gradient(40deg, rgba(252,56,50,1) 0%, rgba(242,195,20,1) 100%);     
+         border-radius: 10%;
+         width: 40%;
+         rotate: -10deg;
+         padding: 25%;
+         margin-left: 9%;
+      }
+      .image2-organize {
+        content: url("../../../assets/features-page/data-management-cb7c9fa3-4cf6-4ab1-8b25-60fed9e637d4-e93b48a-640x264.png");
+        width: 35%;
+        position: absolute;
+        top: 20%;
+      }
+    }
+    .right-organize {
+      width: 40%;
+      h1 {
+        font-size: max(20px, 2vw);
+        margin-bottom: max(20px, 1.5vw);
+      }
+      .right-img-organize {
+        display: flex;
+        align-items: center;
+        margin-bottom: max(20px, 1.5vw);
+        .icon-organize {
+          content: url("../../../assets/features/Rectangle\ 91.png");
+          width: max(30px, 3vw);
+          position: absolute;
+        }
+        .img-organize {
+          content: url("../../../assets/features/machine-learning.png");
+          width: max(13px, 1.3vw);
+          z-index: 1;
+          margin-left: max(8px, .9vw);
+        font-size: max(20px, 2vw);
+      }
+    }
+    .text-gap{
+        display: flex;
+        flex-direction: column;
+        small {
+            font-size: max(10px, 0.8vw);
+            padding-bottom: max(10px,1vw);
+          }
+          span {
+            font-size: max(10px, 0.8vw);
+          }
+    }
+  
+      .flex-organize{
+        display: flex;
+        align-items: center;
+        gap: max(10px, .7vw);
+        margin-top: max(15px,1vw);
+        &:hover svg{
+          animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+          -webkit-animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+      }
+        svg{
+          font-size: max(25px,2vw);
+          color: #541FFA;
+        }
+        p{
+          font-size: max(13px,1vw);
+        }
+      }
+  } 
+}
+
+@media (max-width:1000px) {
+    .organize{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 0 2.5%;
+        gap: max(20px,2.5vw);
+        .right-organize{
+            width: 100%;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        margin: 0 auto;
+        text-align: center;
+        }
+        .left-organize{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 8%;
+            margin: 0 auto;
+            .image2-organize{
+                width: 42%;
+            }
+        }
+    }
+  
+}
+
+@media (max-width:450px) {
+    .organize{
+        .left-organize{
+            .image2-organize{
+                top:15%;
+                @media (max-width:320px) {
+                  top: 10%;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,174 @@
+.guides-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 10% 10% 15%;
+    .left-guides {
+      width: 40%;
+      margin-top: 5%;
+      h1 {
+        font-size: max(25px, 3vw);
+        margin-bottom: max(20px, 2vw);
+      }
+      p {
+        font-size: max(15px, 1vw);
+        margin-bottom: max(20px, 2vw);
+        color: #707070;
+      }
+      .button-guides{
+          display: flex;
+          align-items: center;
+          gap: max(15px,1vw);
+          .btn-forms{
+              background: #F68C37;
+              color: #fff;
+              font-size: max(12px,.85vw);
+              border-radius:50%;
+              padding: max(8px,.6vw) max(10.5px,.7vw) max(8.5px,.65vw);
+              overflow: hidden;
+              border: none;
+              cursor: pointer;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+          }
+          span{font-size: max(10px,.9vw);}
+      }
+    }
+    .right-guides {
+      width: 60%;
+      .image1 {
+        content: url("../../../assets/home/Rectangle\ 5.webp");
+        width: max(300px, 43vw);
+        position: absolute;
+        top: -10%;
+        right: 0;
+      }
+      .image2 {
+        content: url("../../../assets/home/Rectangle\ 5\ Copy.png");
+        width: max(300px, 44vw);
+        position: absolute;
+        top: -10%;
+        right: 0;
+      }
+      .image3 {
+        content: url("../../../assets/guide/image.png");
+        width: 35%;
+        position: absolute;
+        top: 20%;
+        right: 15%;
+      }
+    }
+  }
+  
+  
+  @media (max-width:1000px) {
+      .guides-container{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          flex-direction: column;
+          padding: 10% 2.5% 30%;
+          .left-guides {
+              width: 100%;
+              text-align: center;
+              display: flex;
+              justify-content: center;
+              flex-direction: column;
+              align-items: center;
+            }
+            .right-guides {
+              width: 100%;
+              margin: 10% auto;
+              .image1 {
+                position: absolute;
+                top: 45%;
+                margin-right: 20%;
+              }
+              .image2 {
+                position: absolute;
+                top: 45%;
+                margin-right: 20%;
+              }
+              .image3 {
+                position: absolute;
+                top: 60%;
+                margin-right: 18%;
+                width: 40%;
+              }
+            }
+      }
+  }
+  
+  @media (max-width:600px) {
+      .guides-container{
+        .left-guides h1{
+          margin-top: 5%;
+        }
+          .right-guides{
+            margin: 20% auto 15%;
+              .image3{
+                width: 50%;
+              }
+          }
+      }
+  }
+  @media (max-width:500px) {
+    .guides-container{
+        .right-guides{
+          margin: 30% auto 25%;
+            .image3{
+              width: 50%;
+            }
+        }
+    }
+}
+  
+  @media (max-width:450px) {
+      .guides-container{
+        .left-guides h1{
+          margin-top: 15%;
+        }
+          .right-guides{
+            margin-top: 35%;
+              .image3{
+                  width: 60%;
+              }
+          }
+      }
+  }
+  @media (max-width:400px) {
+      .guides-container{
+        
+          .right-guides{
+              margin: max(280px,45vw) auto max(10px,5vw);
+              .image1{
+                  width: 80%;
+              left: 10%;
+              }
+              .image2{
+                  width: 80%;
+                  left: 10%;
+              }
+              .image3{
+                  width: 70%;
+                  top: 55%;
+                  left: 10%;
+              }
+          }
+      }
+  }
+  
+  @media (max-width:300px) {
+      .guides-container{
+        padding: 0;
+        .left-guides h1{
+          margin-top: 30%;
+        }
+        .left-guides{
+            margin-bottom: 25px;
+        }
+    }
+}

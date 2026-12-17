@@ -1,0 +1,288 @@
+footer{
+    position: relative;
+    background-image: url('../../../assets/footer/Path\ 15721.png');
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position:center !important;
+    padding:10% 5.5% 2%;
+    width: 100%;
+    overflow: hidden;
+    .blue-box1{
+        position: absolute;
+        content: url('../../../assets/footer/Rectangle\ 6.png');
+        width: 20%;
+        left: -10%;
+        top: 0;
+        z-index: -1;
+    }
+    .blue-box2{
+        position: absolute;
+        content: url('../../../assets/footer/Rectangle\ 7.png');
+        width: 20%;
+        right: -10%;
+        top: 0;
+    }
+    .top-footer{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        color: #fff;
+        margin-top: 3%;
+        padding: 2.5% 5%;
+    }
+    .text-footer{
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: max(15px,1vw);
+        h3{
+            font-size: max(20px,1.5vw);
+        }
+        p{
+            font-size: max(13px,.9vw);
+            color: #ddd;
+            width: 75%;
+        }
+    }
+    .email-container{
+        display: flex;
+        align-items: center;
+        background: transparent;
+        border: 2px solid #ddd;
+        width: 45%;
+        border-radius: max(25px, 2vw);
+        padding: 5px;
+        @media(max-width:1200px){
+            width: 350px;
+            max-width: 100%;
+        }
+    }
+    span{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: max(12.5px, 1.15vw);
+        margin:0 max(5px, 0.35vw) 0 max(2vw, 15px);
+        color: #ddd;
+    }
+    input{
+        border:0;
+        padding:0 max(4.5px, 0.25vw)0;
+        background: none;
+        flex: 1;
+        height: max(30px, 3vw);
+        font-size: max(10px, 0.8vw);
+        &::placeholder{
+            color:#ddd;
+        }
+        &:focus{
+            outline: none;
+        }
+    }
+    .btn{
+        height: max(30px, 2.7vw); 
+        background: var(--main-color);
+        border:0;
+        color:#fff;
+        font-size: max(10px, 0.85vw);
+        border-radius:30px;
+        margin-right: 2px;
+        @media(max-width:500px){
+           padding:0 10px;
+        }
+    }
+
+    .middle-footer{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 2.5% 5%;
+        border-top: 1px solid #384465;
+        border-bottom: 1px solid #384465;
+        .follow-us{
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column;
+            small{
+                color: #ddd;
+                font-size: max(13px,1vw);
+                margin-top: max(10px,1vw);
+            }
+            p{
+                color: #ddd;
+                font-size: max(13px,1vw);
+                margin-top: 15%;
+            }
+        }
+        .image-footer{
+            content: url('../../../assets/footer/Group\ 11333.png');
+            width: max(80px,10vw);
+        }
+    }
+    .bg-footer1{
+        display: flex;
+        align-items: center;
+        gap: max(15px,1.1vw);
+    }
+    .file-footer{
+        width: max(30px,2.5vw);
+        height: max(30px,2.5vw);
+        background-color: #18264B;
+        border: 1px solid #656F87;
+        border-radius: max(5px,.2vw);
+        margin-top: max(20px,1vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: .2s ease-out;
+        &:hover{
+            background-color: transparent;
+            border: 1px solid transparent;
+            transition: .2s ease-out;
+            svg{
+                color: var(--main-color);
+                transition: .2s ease-out;
+            }
+        }
+        svg{
+            color: #fff;
+            font-size: max(15px,1vw);
+        }
+    }
+    .right-side-footer{
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        width: 70%;
+        h6{
+            color: #CFD1D9;
+            font-size: max(15px,1vw);
+            margin-bottom: max(5px,.7vw);
+            font-weight: 400;
+        }
+        ul{
+            display: flex;
+            flex-direction: column;
+            a {
+                font-size: max(13px, 0.8vw);
+                color: #CFD1D9;
+                padding: 6px 0;
+                font-weight: 300;
+                &:hover{
+                  color: var(--main-color);
+                }
+              }
+        }
+    }
+    .bottom-footer{
+        display: flex;
+        justify-content: space-between;
+        padding-top: 2%;
+        h4{
+            color: #CFD1D9;
+            font-size: max(10px,1vw);
+        }
+    }
+}   
+
+@media (max-width:1000px) {
+    footer{
+        .top-footer{
+            display: flex;
+            flex-direction: column;
+            gap: max(15px,1vw);
+            margin-top: 5%;
+        }
+        .middle-footer{
+            display: flex;  
+            flex-direction: column;
+            gap: max(20px,1vw);
+            .follow-us{
+                align-items: center;
+            }
+        }
+        .text-footer{
+            p{
+                text-align: center;
+                width: 100%;
+            }
+        }
+     
+        .right-side-footer{
+width: 100%;
+        }
+
+    }
+}
+
+
+
+@media (max-width:800px) {
+    footer{
+        .top-footer{
+            margin-top: 15%;
+        }
+         .right-side-footer{
+                width: 100%;
+                gap: 0;
+                display: flex;
+                .links{
+                    margin: 20px 2%;
+                }
+            }
+    } 
+}
+
+@media (max-width:700px) {
+    footer {
+        .top-footer{
+            margin-top: 25%;
+        }
+        .blue-box1{
+            position: absolute;
+            content: url('../../../assets/footer/Rectangle\ 6.png');
+            width: 30%;
+            left: -15%;
+            top: 0;
+            z-index: -1;
+        }
+        .blue-box2{
+            position: absolute;
+            content: url('../../../assets/footer/Rectangle\ 7.png');
+            width: 30%;
+            right: -15%;
+            top: 0;
+        }
+    }
+}
+
+@media (max-width:500px) {
+    footer{
+        padding-top: 35%;
+        .right-side-footer{
+            width: 100%;
+        }
+        .bottom-footer{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+        .email-container{
+            padding: 0;
+        }
+    }
+}
+
+@media (max-width:340px) {
+    footer{
+        text-align: center;
+        padding-top: 55%;
+        @media (max-width:280px) {
+            .top-footer{
+                margin-top: 45%;
+            }
+        }
+    }
+}

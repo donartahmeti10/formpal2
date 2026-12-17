@@ -1,0 +1,248 @@
+.pricing {
+  position: relative;
+  margin-top: 5%;
+  padding-bottom: 5%;
+  .top-pricing1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: max(15px, 1.5vw);
+    .pricing-btn {
+      background: #f4f3ff;
+      color: #3214f2;
+      font-size: max(12px, 0.85vw);
+      border-radius: max(20px, 1.5vw);
+      padding: max(8px, 0.6vw) max(17.5px, 1.25vw) max(8.5px, 0.65vw);
+      font-weight: 400;
+      overflow: hidden;
+      border: none;
+      cursor: pointer;
+    }
+    h1 {
+      font-size: max(23px, 2.2vw);
+    }
+    small {
+      font-size: max(13px, 1vw);
+      font-weight: 400;
+    }
+  }
+  .img-left-side {
+    content: url("../../../assets/pricing/Rectangle\ 5.png");
+    width: max(300px, 30vw);
+    position: absolute;
+    top: 5%;
+    left: -10%;
+    z-index: -1;
+  }
+  .boxes-pricing {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: max(80px, 10vw);
+    padding: 0 5%;
+    z-index: 1;
+    .box-pricing {
+      width: 30%;
+      border-radius: max(10px, 1vw);
+      padding-bottom: 5%;
+      background-color: #ffffff;
+      border: 1px solid #ddd;
+      transition: margin 0.3s ease-in-out;
+      &:hover {
+        margin-top: -5%;
+        background: rgb(4, 15, 44);
+        background: linear-gradient(
+          310deg,
+          rgba(4, 15, 44, 1) 36%,
+          rgba(27, 44, 89, 1) 73%
+        );
+        color: #fff;
+        .btn {
+          background: #3214f2;
+          color: #fff;
+          bottom: 17%;
+          transition: 0.3s ease-in-out;
+        }
+        .title-pricing span {
+          color: #fff;
+        }
+        .file {
+          .icon,
+          .icon1,
+          .icon2,
+          .icon3,
+          .icon4,
+          .icon5,
+          .icon6,
+          .icon7,
+          .icon8 {
+            filter: invert(100%) brightness(300%);
+          }
+          p {
+            color: #fff;
+          }
+        }
+      }
+    }
+    .btn {
+      position: absolute;
+      bottom: 14%;
+      margin-left: 9%;
+      transition: 0.3s ease-in-out;
+      background: #fff;
+      color: var(--main-color);
+      border: 1px solid var(--main-color);
+      font-size: max(12px, 0.85vw);
+      border-radius: max(20px, 1.5vw);
+      padding: max(8px, 0.6vw) max(17.5px, 1.25vw) max(8.5px, 0.65vw);
+    }
+    .title-pricing {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 5% 10%;
+      gap: max(10px, 0.7vw);
+      h2 {
+        font-size: max(20px, 1.7vw);
+      }
+      h5 {
+        font-size: max(23px, 1.9vw);
+        color: #f68c37;
+      }
+      span {
+        font-size: max(13px, 1vw);
+        color: #707070;
+      }
+    }
+  }
+  .file {
+    display: flex;
+    align-items: center;
+    gap: max(15px, 1.3vw);
+    padding: 2% 10%;
+    p {
+      font-size: max(13px, 1vw);
+      color: #4e4e4e;
+    }
+    .icon {
+      content: url("../../../assets/pricing/Icon\ material-remove-from-queue.png");
+      width: max(20px, 1.5vw);
+    }
+    .icon1 {
+      content: url("../../../assets/pricing/Icon\ awesome-file-export.png");
+      width: max(20px, 1.5vw);
+    }
+    .icon2 {
+      content: url("../../../assets/pricing/Icon\ ionic-logo-google.png");
+      width: max(20px, 1.4vw);
+    }
+    .icon3 {
+      content: url("../../../assets/pricing/Icon\ awesome-file-alt.png");
+      width: max(20px, 1.2vw);
+    }
+    .icon4 {
+      content: url("../../../assets/pricing/Icon\ metro-enter.png");
+      width: max(20px, 1.4vw);
+    }
+    .icon5 {
+      content: url("../../../assets/pricing/Icon\ material-sd-storage.png");
+      width: max(20px, 1.3vw);
+    }
+    .icon6 {
+      content: url("../../../assets/pricing/Icon\ material-email.png");
+      width: max(20px, 1.4vw);
+    }
+    .icon7 {
+      content: url("../../../assets/pricing/Icon\ awesome-chess-queen.png");
+      width: max(20px, 1.5vw);
+    }
+    .icon8 {
+      content: url("../../../assets/pricing/Icon\ material-queue.png");
+      width: max(20px, 1.4vw);
+    }
+  }
+  .btn2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 4% auto 0;
+    font-size: max(12px,.85vw);
+    border-radius: max(20px,1.5vw);
+    padding: max(8px,.6vw) max(17.5px,1.25vw) max(8.5px,.65vw);
+    border: 1px solid var(--main-color);
+    background: none;
+    color: var(--main-color);
+    transition: 0.3s ease-in-out;
+
+&:hover{
+  background: var(--main-color);
+  color: #fff;
+  transition: 0.4s ease-in-out;
+}
+  }
+}
+
+@media (max-width: 1000px) {
+  .pricing {
+    .boxes-pricing {
+        padding: 0 2.5%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+      .box-pricing {
+        width: 45%;
+        .btn{
+            display: none;
+        }
+      }
+    }
+  }
+}
+
+
+@media (max-width:700px) {
+    .pricing {
+        .boxes-pricing {
+            padding: 0 2.5%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+          .box-pricing {
+            width: 60%;
+            .btn{
+                display: none;
+            }
+          }
+        }
+      }
+}
+
+@media (max-width:500px) {
+    .pricing {
+        .img-left-side {
+            width: 80%;
+            top: 5%;
+            left: -18%;
+          }
+        .boxes-pricing {
+            padding: 0 2.5%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+          .box-pricing {
+            width: 80%;
+            .btn{
+                display: none;
+            }
+          }
+        }
+      }
+}

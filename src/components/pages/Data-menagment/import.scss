@@ -1,0 +1,109 @@
+.import {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+    padding: 0 10%;
+    .left-import {
+      width: 60%;
+      .image1-import {
+        background: rgb(28,15,215);
+        background: linear-gradient(40deg, rgba(28,15,215,1) 0%, rgba(156,9,219,1) 100%);
+        padding: 25%;
+        border-radius: 10%;
+        width: 40%;
+        rotate: 20deg;
+        margin-left: 9%;
+      }
+      .image2-import {
+        content: url("../../../assets/data-menagment/quickly-import-export-9844eed9-3093-4070-9b8e-ad2f2ed47d37-74b793e-641x352.png");
+        width: 35%;
+        position: absolute;
+        top: 20%;
+      }
+    }
+    .right-import {
+      width: 40%;
+      h1{
+        font-size: max(20px,2.5vw);
+        margin-bottom: max(15px,1.5vw);
+      }
+    .text-gap{
+        display: flex;
+        flex-direction: column;
+          span {
+            font-size: max(10px, 0.8vw);
+          }
+    }
+  
+      .flex-import{
+        display: flex;
+        align-items: center;
+        gap: max(10px, .7vw);
+        margin-top: max(15px,1vw);
+        svg{
+          font-size: max(25px,2vw);
+          color: #541FFA;
+        }
+        p{
+          font-size: max(13px,1vw);
+        }
+      }
+  } 
+}
+
+@media (max-width:1000px) {
+    .import{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        padding: 0 2.5%;
+        gap: max(20px,2.5vw);
+        .right-import{
+            width: 100%;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        margin: 5% auto;
+        text-align: center;
+        }
+        .left-import{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 8%;
+            margin: 0 auto;
+            .image2-import{
+                width: 42%;
+            }
+        }
+    }
+  
+}
+
+
+@media (max-width:750px) {
+    .import{
+        .left-import{
+            .image2-import{
+                top: 17%;
+            }
+        }
+    }
+}
+
+
+@media (max-width:450px) {
+    .import{
+        .left-import{
+          .image1-import{
+            width: 65%;
+          }
+            .image2-import{
+              width: 50%;
+                top: 8%
+            }
+        }
+    }
+}

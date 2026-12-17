@@ -1,0 +1,76 @@
+.streamline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 10% 5%;
+  .left-streamline {
+    width: 40%;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    h1{
+        font-size: max(25px,2vw);
+        margin-bottom: max(30px,2.5vw);
+    }
+    p{
+        font-size: max(13px,1vw);
+        color: #707070;
+    }
+    .button-streamline{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: max(20px,1.5vw);
+        margin-top: max(15px,1.5vw);
+    }
+  }
+  .right-streamline {
+    width: 60%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .image-streamline{
+        content: url('../../../assets/forms/zoom_customers-1.png');
+        width: 70%;
+    }
+  }
+}
+
+
+
+@media (max-width:1000px) {
+    .streamline{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        .left-streamline{
+            width: 100%;
+            margin: 10% 0;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+}
+
+
+@media (max-width:500px) {
+    .streamline{
+        .right-streamline{
+            .image-streamline{
+                width: 130%;
+                margin-top: 5%;
+            }
+        }
+        .left-streamline{
+            .button-streamline{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    }
+}

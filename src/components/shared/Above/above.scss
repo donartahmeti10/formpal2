@@ -1,0 +1,72 @@
+.above{
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 5%;
+    padding: 0 10%;
+    @media (max-width:1000px) {
+        padding: 0 2.5%;
+    }
+    .leftside-above{
+        display: flex;
+        align-items: flex-start;
+        flex-direction: column;
+      gap: max(20px,1.5vw);
+      width: 50%;
+      h2{
+        font-size: max(20px,1.5vw);
+      }
+      p{
+        font-size: max(15px,1vw);
+      }
+    }
+    .rightside-above{
+        width: 50%;
+        display: flex;
+        align-items: flex-end;
+        .image-above{
+            content: url('../../../assets/pricing/undraw_automation.png');
+            width: max(200px,35vw);
+        }
+    }
+}
+
+
+@media (max-width:768px) {
+    .above{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: max(30px,3vw);
+        .leftside-above{
+            display: flex;
+            align-items: center;
+        }
+        .rightside-above{
+            width: 60%;
+          margin-left: 2%;
+          .image-above{
+            width: 100%;
+        }
+        }
+    }
+}
+
+
+@media (max-width:500px) {
+    .above{
+        .rightside-above{
+            width: 80%;
+            @media (max-width:350px) {
+                width: 100%;
+            }
+            .image-above{
+                width: 100%;
+            }
+        }
+     
+    }
+}

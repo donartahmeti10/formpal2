@@ -1,0 +1,177 @@
+.start {
+  position: relative;
+  .top-start {
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    gap:10px;
+    h1 {
+      font-size: max(25px, 2.5vw);
+    }
+    small{
+      margin-left: max(5px,.7vw);
+      font-size: max(25px,2.5vw);
+      color: #1C0FD7;
+    }
+  }
+  .middle-start {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 3% 1.5%;
+    width: 80%;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    background: rgb(6,34,119);
+background: linear-gradient(0deg, rgba(6,34,119,1) 0%, rgba(3,21,69,1) 51%, rgba(5,36,127,1) 100%);
+    // .images-start {
+    //   position: absolute;
+    //   content: url("../../../assets/pricing/Mask\ Group\ 2.png");
+    //   width: 90%;
+    //   left: -5%;
+    //   z-index: -1;
+    // }
+  }
+  .left-start {
+    padding-left:5%;
+    z-index: 1;
+    color: #fff;
+    h2 {
+      font-size: max(25px, 2.5vw);
+      color: #fff;
+      margin-bottom: 20px;
+    }
+    h3 {
+        font-size: max(25px, 2.5vw);
+        margin-bottom: 20px;
+    }
+    p {
+        font-size: max(15px,1vw);
+        width: 70%;
+        margin-bottom: 40px;
+    }
+  }
+  .right-start{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: max(20px,3vw);
+    width: 80%;
+    .line1{
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+     .line2{
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+    .file-start{
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      width: 10%;
+      gap: max(10px,1vw);
+      span{
+        font-size: max(10px,1.2vw);
+        color: #FFFFFF;
+      }
+    }
+    .image1-start{
+      content: url('../../../assets/pricing/XMLID_223_.png');
+      width: max(20px,2vw);
+    }
+    .image2-start{
+      content: url('../../../assets/pricing/1534129544.png');
+      width: max(20px,2vw);
+    }
+    .image3-start{
+      content: url('../../../assets/pricing/XMLID_75_.png');
+      width: max(20px,2vw);
+    }
+    .image4-start{
+      content: url('../../../assets/pricing/XMLID_227_.png');
+      width: max(20px,2vw);
+    }
+    .image5-start{
+      content: url('../../../assets/pricing/user\(1\).png');
+      width: max(20px,2vw);
+    }
+    .image6-start{
+      content: url('../../../assets/pricing/Group\ 11283.png');
+      width: max(20px,2vw);
+    }
+  }
+}
+
+
+
+@media (max-width:1150px) {
+  .start{
+    .right-start{
+      width: 100%;
+    }
+  }
+}
+
+@media (max-width:1000px) {
+  .start{
+  .middle-start{
+    padding: 2% 0;
+    width: 100%;
+  }
+  }
+}
+@media (max-width:750px) {
+  .start{
+  .middle-start{
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    padding: 2% 0;
+    width: 100%;
+  }
+  .right-start{
+    padding-right:15%;
+  }
+  }
+}
+
+@media (max-width:500px) {
+  .start{
+    display: flex;
+    flex-direction: column;
+    .top-start{
+      display: flex;
+      align-items: center;
+      margin: 0 auto;
+    }
+    .middle-start{
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 50px;
+    }
+    .left-start{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      p{
+        width: 100%;
+        align-items: center;
+        text-align: center;
+      }
+    }
+    .right-start{
+      display: flex;
+      align-items: center;
+      padding-left:15% ;
+      .line1{
+        display: flex;
+      }
+      .line2{
+        display: flex;
+      }
+    }
+  }
+}

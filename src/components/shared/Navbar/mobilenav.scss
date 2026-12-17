@@ -1,0 +1,230 @@
+.mobile-nav .sidebar {
+  position: fixed;
+  background-color: #fff;
+  z-index: 110;
+  width: 300px;
+  max-width: 85%;
+  height: 100%;
+  min-height: 100vh;
+  overflow: auto;
+  top: 0;
+  left: 0;
+  animation: slideSidebar 0.3s linear;
+  .logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13.7px 25px;
+    button {
+      display: flex;
+      color: #333;
+      background: none;
+      border: none;
+      font-size: max(20px, 3vw);
+      cursor: pointer;
+    }
+  }
+  .mobilenav {
+    display: flex;
+    align-items: center;
+    gap: max(5px, 0.7vw);
+  }
+  .sidebar-logo {
+    width: max(15px, 2.3vw);
+    content: url("../../../assets/nav/Layer_x0020_1.png");
+  }
+  .sidebar-link {
+    border-bottom: 1px solid #ddd;
+    &:hover .inner-sidebar-link {
+      border-left: 4px solid var(--main-color);
+    }
+  }
+  .inner-sidebar-link {
+    display: flex;
+    align-items: center;
+    padding: 15px 26px;
+    border-left: 4px solid transparent;
+    .link {
+      color: #222;
+      font-size: max(10px, 1.5vw);
+    }
+    button {
+      border: 0;
+      flex: 1;
+      display: flex;
+      justify-content: flex-end;
+      font-size: max(13px, 1vw);
+      background: none;
+      cursor: pointer;
+    }
+  }
+  .sidebar-auth {
+    padding: 10px 30px;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: max(10px, 1.5vw);
+    .first-button {
+      color: #000;
+      font-size: max(15px, 1vw);
+    }
+  }
+  .dropdown-link {
+    display: flex;
+    flex-direction: column;
+  }
+  h5 {
+    color: #777;
+    width: fit-content;
+    max-width: 100%;
+    width: 60%;
+    text-transform: uppercase;
+    font-size: max(10px, 0.8vw);
+    padding: 10px max(5px, 2vw) max(10px, 0.5vw);
+    border-bottom: 1.5px solid #efefef;
+    font-weight: 500;
+    margin: 0 0 max(10px, 1vw) max(10px, 1vw);
+    cursor: pointer;
+  }
+  .sidebar-title {
+    padding: max(10px, 1vw) max(10px, 3vw);
+    border-bottom: 1px solid #ddd;
+    h2 {
+      font-size: max(13px, 1.5vw);
+      color: #222;
+      font-weight: 500;
+    }
+    p {
+      font-size: max(10px, 1.2vw);
+      color: #222;
+      font-weight: 300;
+    }
+  }
+  .btn-one {
+    background: none;
+    border: 1px solid #3214f2;
+    color: var(--main-color);
+    font-size: max(10px, 0.9vw);
+    border-radius: max(20px, 1.5vw);
+    padding: max(5px, 0.4vw) max(10px, 1vw) max(6.5px, 0.4vw);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    gap: max(5px, 0.5vw);
+    font-weight: 700;
+    margin: max(10px, 1.5vw) max(10px, 3vw);
+    svg {
+      font-size: max(10px, 1.5vw);
+      color: var(--main-color);
+      font-weight: 700;
+      animation: wobble-horizontal-on-hover;
+    }
+  }
+  .right-side-item {
+    padding: max(5px, 1vw) max(10px, 3.5vw);
+  }
+  .right .btn {
+    margin-top: max(10px, 1.5vw);
+  }
+  .right h5 {
+    color: #777;
+    width: fit-content;
+    max-width: 100%;
+    width: 90%;
+    text-transform: uppercase;
+    font-size: max(10px, 0.8vw);
+    padding: 10px max(5px, 2vw) max(10px, 0.5vw);
+    border-bottom: 1.5px solid #efefef;
+    font-weight: 500;
+    margin: 0 0 max(10px, 1vw) max(10px, 1vw);
+    cursor: pointer;
+  }
+  .right1 {
+    position: relative;
+    padding: 0 0 10px 0;
+    h5 {
+        color: #777;
+        width: fit-content;
+        max-width: 100%;
+        width: 90%;
+        text-transform: uppercase;
+        font-size: max(10px, 0.8vw);
+        padding: 10px max(5px, 2vw) max(10px, 0.5vw);
+        border-bottom: 1.5px solid #efefef;
+        font-weight: 500;
+        margin: 0 0 max(10px, 1vw) max(10px, 1vw);
+        cursor: pointer;
+      }
+  }
+  .bg-sidebar {
+    content: url("../../../assets/megamenu/Image_shape.png");
+    width: max(200px, 21vw);
+    margin-left: max(50px, 4vw);
+    z-index: -1;
+
+    @media (max-width:350px) {
+        margin-left: 30px;
+    }
+  }
+  .shadow-mg-sidebar {
+    content: url("../../../assets/megamenu/shadow.png");
+    position: absolute;
+    width: max(200px, 21vw);
+    top: 45px;
+    left: max(50px, 4vw);
+    @media (max-width:350px) {
+        left: 30px;
+    }
+  }
+  .all-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    position: absolute;
+    top: 95px;
+    left: max(50px, 4vw);
+    color: #fff;
+    width: 70%;
+    padding: 0 max(7px,1vw);
+    h4 {
+      font-size: max(10px, 1vw);
+    }
+    span {
+      font-size: max(10px, 1vw);
+    }
+  }
+  .icon-mg {
+    content: url("../../../assets/megamenu/Group\ 40676.png");
+    position: absolute;
+    width: max(100px, 10vw);
+    bottom: 140px;
+  }
+  .btn-mg{
+    padding: max(8px, 0.6vw) max(15px, 1.4vw) max(8.5px, 0.6vw);
+    border-radius: max(20px, 1.5vw);
+    font-size: max(10px, 0.7vw);
+    background: none;
+    border: 1px solid #fff;
+    color: #fff;
+  }
+}
+.mobile-nav .backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #000;
+  width: 100%;
+  height: 100%;
+  opacity: 0.75;
+  z-index: 100;
+}
+
+@keyframes slideSidebar {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}

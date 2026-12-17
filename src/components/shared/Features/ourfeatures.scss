@@ -1,0 +1,235 @@
+.ourfeatures {
+  position: relative;
+  padding: 0 17.5%;
+  .top-features {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: max(20px, 1.5vw);
+    button {
+      background: #f4f3ff;
+      color: #3214f2;
+      font-size: max(12px, 0.85vw);
+      border-radius: max(20px, 1.5vw);
+      padding: max(8px, 0.6vw) max(17.5px, 1.25vw) max(8.5px, 0.65vw);
+      font-weight: 400;
+      overflow: hidden;
+      border: none;
+      cursor: pointer;
+    }
+    h3 {
+      font-size: max(20px, 2vw);
+    }
+    p {
+      font-size: max(13px, 1.3vw);
+      font-weight: 300;
+    }
+  }
+  .box {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+  }
+  .boxes {
+    width: 27%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin: max(20px, 1.5vw) 0;
+    border: 1px solid #d1cff7;
+    border-radius: 15px;
+    padding: max(15px, 1.5vw);
+    &:hover {
+      padding: max(20px,2vw);
+      background-color: #3214f2;
+      color: #fff;
+      span {
+        color: #fff;
+      }
+      .learn-more{
+        margin-top: max(10px,.9vw);
+        visibility: visible;
+        font-size: max(10px,.9vw);
+        cursor: pointer;
+        &:hover svg {
+          animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+          -webkit-animation: hvr-icon-wobble-horizontal 1s ease-in-out;
+      }
+        svg{
+          font-size: max(10px,1.6vw);
+        }
+      }
+    }
+    h3 {
+      font-size: max(13px, 1vw);
+      margin: max(10px, 0.7vw) 0;
+    }
+    span {
+      font-size: max(10px, 0.8vw);
+      color: #4c4c4c;
+    }
+
+  }
+  .wrapper {
+    display: flex;
+    flex-direction: column;
+    .item{
+      display: flex;
+      align-items: center;
+      .icon1{
+        width: 35px;
+        height: 35px;
+        z-index: 1;
+        background: rgb(156,9,219);
+    background: linear-gradient(298deg, rgba(156,9,219,1) 0%, rgba(28,15,215,1) 100%);
+    border-radius: 7px;
+        }
+        .img1{
+          content: url('../../../assets/features/smart-notifications.png');
+          width: 20px;
+          z-index: 11;
+          margin-left: 8px;
+          position: absolute;
+        }
+        .icon2{
+          width: 35px;
+          height: 35px;
+          z-index: 1;
+          background: rgb(242,195,20);
+          background: linear-gradient(329deg, rgba(242,195,20,1) 0%, rgba(252,56,50,1) 100%);
+      border-radius: 7px;
+          }
+          .img2{
+            content: url('../../../assets/features/machine-learning.png');
+            width: 18px;
+            z-index: 11;
+            margin-left: 8px;
+            position: absolute;
+          }
+          .icon3{
+            width: 35px;
+            height: 35px;
+            z-index: 1;
+            background: rgb(50,251,252);
+            background: linear-gradient(329deg, rgba(50,251,252,1) 0%, rgba(50,20,242,1) 100%);
+        border-radius: 7px;
+            }
+            .img3{
+              content: url('../../../assets/features/security.png');
+              width: 18px;
+              z-index: 10;
+              margin-left: 8px;
+              position: absolute;
+            }
+            .icon4{
+              width: 35px;
+              height: 35px;
+              z-index: 1;
+              background: rgb(156,9,219);
+              background: linear-gradient(329deg, rgba(156,9,219,1) 0%, rgba(255,65,124,1) 100%);
+          border-radius: 7px;
+              }
+              .img4{
+                content: url('../../../assets/features/Icon\ awesome-share-square.png');
+                width: 18px;
+                z-index: 10;
+                margin-left: 8px;
+                position: absolute;
+              }
+            .icon5{
+              width: 35px;
+              height: 35px;
+              z-index: 1;
+              background: rgb(28,15,215);
+              background: linear-gradient(329deg, rgba(28,15,215,1) 0%, rgba(67,60,186,1) 100%);
+          border-radius: 7px;
+              }
+              .img5{
+                content: url('../../../assets/features/book\(1\).png');
+                width: 18px;
+                z-index: 11;
+                margin-left: 8px;
+                position: absolute;
+              }
+              .icon6{
+                width: 35px;
+                height: 35px;
+                z-index: 1;
+                background: rgb(20,242,225);
+                background: linear-gradient(329deg, rgba(20,242,225,1) 0%, rgba(44,124,29,1) 100%);
+            border-radius: 7px;
+                }
+                .img6{
+                  content: url('../../../assets/features/Icon\ ionic-ios-card.png');
+                  width: 18px;
+                  z-index: 10;
+                  margin-left: 8px;
+                  position: absolute;
+                }
+    }
+    .icon {
+      display: flex;
+      align-items: flex-start;
+      position: absolute;
+      margin-left: max(10px, 0.7vw);
+      width: max(20px, 1.2vw);
+    }
+  }
+  .learn-more{
+    display: flex;
+    align-items: center;
+    visibility: hidden;
+    gap: max(7px,.5vw);
+
+  }
+  .view{
+display: flex;
+align-items: center;
+justify-content: center;
+margin: 0 auto;
+font-size: max(12px,.85vw);
+border-radius: max(20px,1.5vw);
+padding: max(8px,.6vw) max(17.5px,1.25vw) max(8.5px,.65vw);
+border: 1px solid var(--main-color);
+background: none;
+color: var(--main-color);
+transition: 0.3s ease-in-out;
+
+&:hover{
+  background: var(--main-color);
+  color: #fff;
+  transition: 0.4s ease-in-out;
+}
+  }
+}
+
+@media (max-width: 1000px) {
+  .ourfeatures {
+    padding: 0 10%;
+    .boxes {
+      width: 45%;
+    }
+  }
+}
+@media (max-width: 700px) {
+  .ourfeatures {
+    padding: 0 2.5%;
+    .boxes {
+      width: 50%;
+      margin-left: 25%;
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .ourfeatures {
+    padding: 0 2.5%;
+    .boxes {
+      width: 70%;
+      margin-left: 15%;
+    }
+  }
+}

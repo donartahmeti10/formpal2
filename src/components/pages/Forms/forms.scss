@@ -1,0 +1,213 @@
+.container-forms {
+    position: relative;
+    margin: 10% 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 7.5%;
+    .left-forms {
+      width: 55%;
+      h2 {
+        font-size: max(25px, 2.5vw);
+        margin-bottom: max(15px, 1vw);
+      }
+      p {
+        font-size: max(14px, 1vw);
+        font-weight: 400;
+        margin-bottom: max(30px, 3vw);
+        color: #707070;
+      }
+    }
+    .buttons-forms{
+        display: flex;
+        align-items: center;
+        gap: max(20px,1vw);
+        .btn-forms{
+            background: #F68C37;
+            color: #fff;
+            font-size: max(12px,.85vw);
+            border-radius:50%;
+            padding: max(8px,.6vw) max(10.5px,.7vw) max(8.5px,.65vw);
+            overflow: hidden;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+  }
+  .container-forms .right {
+    width: 45%;
+    .image1 {
+      content: url("../../../assets/home/Rectangle\ 5.webp");
+      width: max(300px, 43vw);
+      position: absolute;
+      top: -35%;
+      right: 0;
+    }
+    .image2 {
+      content: url("../../../assets/home/Rectangle\ 5\ Copy.png");
+      width: max(300px, 44vw);
+      position: absolute;
+      top: -35%;
+      right: 0;
+    }
+    .image-forms3 {
+      content: url("../../../assets/forms/Spot-Graphics-Outlined.png");
+      width: max(200px, 35vw);
+      position: absolute;
+      top: 0;
+      right: 15%;
+    }
+  }
+  
+  .container-forms .boxes {
+    position: relative;
+    .box1 {
+      position: absolute;
+      content: url("../../../assets/home/Rectangle\ 7.png");
+      width: 40%;
+      bottom: -25vw;
+      left: -40%;
+      overflow: hidden;
+    }
+    .image4 {
+      position: absolute;
+      content: url("../../../assets/home/8.png");
+      width: 40%;
+      bottom: -25vw;
+      right: -10%;
+    }
+  }
+  
+  @media (max-width: 1000px) {
+    .container-forms {
+      padding: 0 2.5%;
+      margin: 15% auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      .left-forms {
+        width: 100%;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+      }
+      .right {
+        width: 100%;
+        margin: 35% auto;
+        .image1 {
+          position: absolute;
+          top: 45%;
+          margin-right: 20%;
+        }
+        .image2 {
+          position: absolute;
+          top: 45%;
+          margin-right: 20%;
+        }
+        .image-forms3 {
+          position: absolute;
+          top: 60%;
+          margin-right: 15%;
+          width: 45%;
+        }
+      }
+    }
+    .front-icons {
+      margin: auto;
+    }
+  }
+  @media (max-width: 800px) {
+    .container-forms .right {
+      .image1,
+      .image2,
+      .image-forms3 {
+        margin-top: 5%;
+      }
+    }
+  }
+  @media (max-width: 650px) {
+    .container-forms {
+      margin: 25% auto;
+      .right {
+        .image1,
+        .image2 {
+          width: 45%;
+          margin-top: 15%;
+        }
+        .image-forms3 {
+          margin-top: 15%;
+        }
+      }
+    }
+  }
+  
+  @media (max-width: 500px) {
+    .container-forms .right {
+        margin: 40% auto;
+        .image1,
+        .image2 {
+          width: 60%;
+          margin-top: 15%;
+        }
+        .image-forms3 {
+          width: 60%;
+          margin-top: 10%;
+        }
+      }
+    }
+  
+  @media (max-width: 400px) {
+    .container-forms {
+      margin: 25% auto;
+      .right {
+        margin: 40% auto;
+        .image1,
+        .image2 {
+          width: 60%;
+          margin-top: 40%;
+        }
+        .image-forms3 {
+          width: 55%;
+          margin-top: 30%;
+        }
+      }
+    }
+  }
+  @media (max-width: 330px) {
+    .container-forms .right {
+        margin: 40% auto;
+        .image1,
+        .image2 {
+          width: 65%;
+          margin-top: 50%;
+          margin-right: 10%;
+        }
+        .image-forms3 {
+          width: 60%;
+          margin-top: 45%;
+          margin-right: 5%;
+        }
+      }
+    }
+  
+  @media (max-width: 300px) {
+      .container-forms .right {
+        .image1,
+        .image2 {
+          width: 65%;
+          margin-top: 55%;
+        }
+        .image-forms3 {
+          width: 55%;
+          margin-top: 55%;
+        }
+      }
+    }
+  

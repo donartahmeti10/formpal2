@@ -1,0 +1,132 @@
+.entry{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    flex-wrap: wrap;
+    padding: 0 10%;
+    margin-top: 5%;
+    .left-entry{
+      width: 40%;
+       h1{
+        font-size: max(20px,2.5vw);
+        margin-bottom: max(15px,1.5vw);
+      }
+      .text-gap{
+        display: flex;
+        flex-direction: column;
+          span {
+            font-size: max(10px, 0.8vw);
+          }
+    }
+    .flex-entry{
+      display: flex;
+      align-items: center;
+      gap: max(10px, .7vw);
+      margin-top: max(15px,1vw);
+      svg{
+        font-size: max(25px,2vw);
+        color: #541FFA;
+      }
+      p{
+        font-size: max(13px,1vw);
+      }
+    }
+      
+    }
+    .right-entry{
+      width: 60%;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      .image1-entry {
+        background: rgb(50,20,242);
+        background: linear-gradient(40deg, rgba(50,20,242,1) 0%, rgba(50,251,252,1) 100%);
+        padding: 25%;
+        border-radius: 10%;
+        width: 40%;
+        rotate: 20deg;
+        margin-right: 15%;
+      }
+      .image2-entry {
+        content: url("../../../assets/data-menagment/configure-entry-data-3959f809-caea-4af5-a3dc-94a39c604477-7788b21-640x384.png");
+        width: 35%;
+        position: absolute;
+        top: 15%;
+      }
+    }
+  }
+  
+  
+  @media (max-width:1000px) {
+    .entry{
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      .right-entry{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 5%;
+        margin: 5% auto ;
+        .image2-entry{
+          margin-top: max(140px,15vw);
+        }
+        .image1-entry{
+          margin-right: 5%;
+        }
+      }
+      .left-entry{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    margin: 0 auto;
+    text-align: center;
+      }
+    }
+  }
+  
+  
+  
+  @media (max-width:550px) {
+    .entry{
+      .right-entry{
+        margin: 10% 0;
+        .image1-entry{
+          width: 70%;
+        }
+        .image2-entry{
+          width: 43%;
+          margin-top:max(140px,25vw);
+        }
+      }
+    }
+  }
+  @media (max-width:421px) {
+    .entry{
+      .right-entry{
+        .image1-entry{
+          width: 70%;
+        }
+        .image2-entry{
+          width: 45%;
+          margin-top:max(145px,33vw);
+        }
+      }
+    }
+  }
+  @media (max-width:300px) {
+    .entry{
+      .right-entry{
+        margin: 20% 0;
+        .image1-entry{
+          width: 75%;
+        }
+        .image2-entry{
+          width: 50%;
+          margin-top:max(175px,40vw);
+        }
+      }
+    }
+  }
